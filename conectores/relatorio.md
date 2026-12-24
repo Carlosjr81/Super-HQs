@@ -1,6 +1,6 @@
 # Relatório da sincronização do acervo
 
-Gerado em 2026-12-22T23:12:52.127Z. Gravado a cada execução por `conectores/rodar.js`.
+Gerado em 2026-12-24T06:14:45.095Z. Gravado a cada execução por `conectores/rodar.js`.
 
 | Fonte | Situação | Mudança | Na fonte | Publicadas | Em revisão |
 |---|---|---|---|---|---|
